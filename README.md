@@ -1,7 +1,7 @@
 # Prompt Library v1 — Social Media Caption Generator
 
 **Generative AI & Prompt Engineering**
-**Task:** Build Your First Reusable Prompt Library
+Build My First Reusable Prompt Library
 **Use Case Chosen:** Social Media Captions
 
 ---
